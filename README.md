@@ -74,7 +74,8 @@ find / -name flag.txt
 → /app/flag.txt
 🏁 Flag
 flag{REDACTED}
-📸 Screenshots
+<img width="1581" height="224" alt="TimeTracker" src="https://github.com/user-attachments/assets/61d906c5-c08a-4ee2-8fa2-00600f4e5514" />
+
 
 Add screenshots in the screenshots/ folder
 
